@@ -1,0 +1,254 @@
+{
+  "categories": [
+    {
+      "name": "CET-4",
+      "words": [
+        {
+          "id": "word_001",
+          "word": "abandon",
+          "phonetic_uk": "[əˈbændən]",
+          "phonetic_us": "[əˈbændən]",
+          "definition": "v. 放弃，遗弃",
+          "example": "She abandoned her husband and children."
+        },
+        {
+          "id": "word_002",
+          "word": "ability",
+          "phonetic_uk": "[əˈbɪləti]",
+          "phonetic_us": "[əˈbɪləti]",
+          "definition": "n. 能力",
+          "example": "She has the ability to speak three languages."
+        },
+        {
+          "id": "word_003",
+          "word": "able",
+          "phonetic_uk": "[ˈeɪbl]",
+          "phonetic_us": "[ˈeɪbl]",
+          "definition": "adj. 能够的，有能力的",
+          "example": "He is able to swim very fast."
+        },
+        {
+          "id": "word_004",
+          "word": "about",
+          "phonetic_uk": "[əˈbaʊt]",
+          "phonetic_us": "[əˈbaʊt]",
+          "definition": "prep. 关于，大约",
+          "example": "What is the book about?"
+        },
+        {
+          "id": "word_005",
+          "word": "above",
+          "phonetic_uk": "[əˈbʌv]",
+          "phonetic_us": "[əˈbʌv]",
+          "definition": "prep. 在...上面",
+          "example": "The bird flew above the tree."
+        },
+        {
+          "id": "word_006",
+          "word": "abroad",
+          "phonetic_uk": "[əˈbrɔːd]",
+          "phonetic_us": "[əˈbrɔːd]",
+          "definition": "adv. 在国外",
+          "example": "She went abroad to study medicine."
+        },
+        {
+          "id": "word_007",
+          "word": "absence",
+          "phonetic_uk": "[ˈæbsəns]",
+          "phonetic_us": "[ˈæbsəns]",
+          "definition": "n. 缺席，不在",
+          "example": "His absence was noted by the teacher."
+        },
+        {
+          "id": "word_008",
+          "word": "absolute",
+          "phonetic_uk": "[ˈæbsəluːt]",
+          "phonetic_us": "[ˈæbsəluːt]",
+          "definition": "adj. 绝对的，完全的",
+          "example": "It is an absolute necessity."
+        },
+        {
+          "id": "word_009",
+          "word": "accept",
+          "phonetic_uk": "[əkˈsept]",
+          "phonetic_us": "[əkˈsept]",
+          "definition": "v. 接受，承认",
+          "example": "Please accept my sincere apology."
+        },
+        {
+          "id": "word_010",
+          "word": "access",
+          "phonetic_uk": "[ˈækses]",
+          "phonetic_us": "[ˈækses]",
+          "definition": "n. 入口，访问 v. 访问",
+          "example": "You need a password to access the computer."
+        },
+        {
+          "id": "word_011",
+          "word": "accident",
+          "phonetic_uk": "[ˈæksɪdənt]",
+          "phonetic_us": "[ˈæksɪdənt]",
+          "definition": "n. 事故，意外",
+          "example": "There was a car accident on the highway."
+        },
+        {
+          "id": "word_012",
+          "word": "accomplish",
+          "phonetic_uk": "[əˈkʌmplɪʃ]",
+          "phonetic_us": "[əˈkʌmplɪʃ]",
+          "definition": "v. 完成，实现",
+          "example": "She accomplished her goal of learning Chinese."
+        },
+        {
+          "id": "word_013",
+          "word": "account",
+          "phonetic_uk": "[əˈkaʊnt]",
+          "phonetic_us": "[əˈkaʊnt]",
+          "definition": "n. 账户，描述",
+          "example": "He opened a bank account yesterday."
+        },
+        {
+          "id": "word_014",
+          "word": "achieve",
+          "phonetic_uk": "[əˈtʃiːv]",
+          "phonetic_us": "[əˈtʃiːv]",
+          "definition": "v. 达到，获得",
+          "example": "You can achieve anything with hard work."
+        },
+        {
+          "id": "word_015",
+          "word": "across",
+          "phonetic_uk": "[əˈkrɒs]",
+          "phonetic_us": "[əˈkrɔːs]",
+          "definition": "prep. 穿过，横过",
+          "example": "Walk across the street to find the store."
+        },
+        {
+          "id": "word_016",
+          "word": "active",
+          "phonetic_uk": "[ˈæktɪv]",
+          "phonetic_us": "[ˈæktɪv]",
+          "definition": "adj. 积极的，主动的",
+          "example": "She leads an active lifestyle."
+        },
+        {
+          "id": "word_017",
+          "word": "activity",
+          "phonetic_uk": "[ækˈtɪvəti]",
+          "phonetic_us": "[ækˈtɪvəti]",
+          "definition": "n. 活动",
+          "example": "The children enjoyed outdoor activities."
+        },
+        {
+          "id": "word_018",
+          "word": "actor",
+          "phonetic_uk": "[ˈæktə]",
+          "phonetic_us": "[ˈæktər]",
+          "definition": "n. 演员",
+          "example": "He is a famous Hollywood actor."
+        },
+        {
+          "id": "word_019",
+          "word": "actual",
+          "phonetic_uk": "[ˈæktʃuəl]",
+          "phonetic_us": "[ˈæktʃuəl]",
+          "definition": "adj. 实际的，真实的",
+          "example": "What were his actual words?"
+        },
+        {
+          "id": "word_020",
+          "word": "adapt",
+          "phonetic_uk": "[əˈdæpt]",
+          "phonetic_us": "[əˈdæpt]",
+          "definition": "v. 适应，调整",
+          "example": "It took him a while to adapt to his new school."
+        }
+      ]
+    },
+    {
+      "name": "CET-6",
+      "words": [
+        {
+          "id": "word_101",
+          "word": "abandon",
+          "phonetic_uk": "[əˈbændən]",
+          "phonetic_us": "[əˈbændən]",
+          "definition": "v. 放弃，放纵",
+          "example": "He abandoned his wife and children."
+        },
+        {
+          "id": "word_102",
+          "word": "abdomen",
+          "phonetic_uk": "[ˈæbdəmən]",
+          "phonetic_us": "[ˈæbdəmən]",
+          "definition": "n. 腹部",
+          "example": "He had a pain in his abdomen."
+        },
+        {
+          "id": "word_103",
+          "word": "abnormal",
+          "phonetic_uk": "[æbˈnɔːml]",
+          "phonetic_us": "[æbˈnɔːrml]",
+          "definition": "adj. 反常的，不正常的",
+          "example": "The weather has been abnormal lately."
+        },
+        {
+          "id": "word_104",
+          "word": "aboard",
+          "phonetic_uk": "[əˈbɔːd]",
+          "phonetic_us": "[əˈbɔːrd]",
+          "definition": "adv. 在船上，在飞机上",
+          "example": "Welcome aboard!"
+        },
+        {
+          "id": "word_105",
+          "word": "abolish",
+          "phonetic_uk": "[əˈbɒlɪʃ]",
+          "phonetic_us": "[əˈbɑːlɪʃ]",
+          "definition": "v. 废除，取消",
+          "example": "They abolished the old rules."
+        },
+        {
+          "id": "word_106",
+          "word": "abundant",
+          "phonetic_uk": "[əˈbʌndənt]",
+          "phonetic_us": "[əˈbʌndənt]",
+          "definition": "adj. 丰富的，充裕的",
+          "example": "The country has abundant natural resources."
+        },
+        {
+          "id": "word_107",
+          "word": "academic",
+          "phonetic_uk": "[ˌækəˈdemɪk]",
+          "phonetic_us": "[ˌækəˈdemɪk]",
+          "definition": "adj. 学术的，学院的",
+          "example": "She has an impressive academic record."
+        },
+        {
+          "id": "word_108",
+          "word": "accelerate",
+          "phonetic_uk": "[əkˈseləreɪt]",
+          "phonetic_us": "[əkˈseləreɪt]",
+          "definition": "v. 加速，促进",
+          "example": "The car accelerated smoothly."
+        },
+        {
+          "id": "word_109",
+          "word": "accept",
+          "phonetic_uk": "[əkˈsept]",
+          "phonetic_us": "[əkˈsept]",
+          "definition": "v. 接受，认可",
+          "example": "Please accept this gift."
+        },
+        {
+          "id": "word_110",
+          "word": "access",
+          "phonetic_uk": "[ˈækses]",
+          "phonetic_us": "[ˈækses]",
+          "definition": "n. 入口，途径 vt. 访问",
+          "example": "The building has wheelchair access."
+        }
+      ]
+    }
+  ]
+}

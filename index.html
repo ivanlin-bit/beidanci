@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>背单词 - 英语学习助手</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 侧边栏导航 -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">背单词</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active" data-page="home">
+                    <span class="nav-icon">🏠</span>
+                    <span class="nav-text">首页</span>
+                </a>
+                <a href="#" class="nav-item" data-page="study">
+                    <span class="nav-icon">📖</span>
+                    <span class="nav-text">学习</span>
+                </a>
+                <a href="#" class="nav-item" data-page="quiz">
+                    <span class="nav-icon">🎯</span>
+                    <span class="nav-text">抽查</span>
+                </a>
+                <a href="#" class="nav-item" data-page="dictation">
+                    <span class="nav-icon">✍️</span>
+                    <span class="nav-text">听写</span>
+                </a>
+                <a href="#" class="nav-item" data-page="review">
+                    <span class="nav-icon">📅</span>
+                    <span class="nav-text">复习计划</span>
+                </a>
+                <a href="#" class="nav-item" data-page="plan">
+                    <span class="nav-icon">⚙️</span>
+                    <span class="nav-text">学习计划</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="pronunciation-toggle">
+                    <span>发音:</span>
+                    <button class="pron-type active" data-type="uk">英式</button>
+                    <button class="pron-type" data-type="us">美式</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 首页 -->
+            <div class="page" id="page-home">
+                <div class="page-header">
+                    <h1>欢迎回来！</h1>
+                    <p class="date" id="current-date"></p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card today-review">
+                        <div class="stat-icon">📝</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="today-review-count">0</div>
+                            <div class="stat-label">今日待复习</div>
+                        </div>
+                    </div>
+                    <div class="stat-card new-words">
+                        <div class="stat-icon">🆕</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="new-words-count">0</div>
+                            <div class="stat-label">今日新词</div>
+                        </div>
+                    </div>
+                    <div class="stat-card total-learned">
+                        <div class="stat-icon">✅</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="total-learned">0</div>
+                            <div class="stat-label">已学单词</div>
+                        </div>
+                    </div>
+                    <div class="stat-card streak">
+                        <div class="stat-icon">🔥</div>
+                        <div class="stat-info">
+                            <div class="stat-value" id="streak-days">0</div>
+                            <div class="stat-label">连续天数</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="quick-actions">
+                    <h2>快速开始</h2>
+                    <div class="action-buttons">
+                        <button class="action-btn primary" data-action="review-today">
+                            <span class="btn-icon">📝</span>
+                            复习今日
+                        </button>
+                        <button class="action-btn" data-action="learn-new">
+                            <span class="btn-icon">🆕</span>
+                            学习新词
+                        </button>
+                        <button class="action-btn" data-action="quick-quiz">
+                            <span class="btn-icon">🎯</span>
+                            随机抽查
+                        </button>
+                        <button class="action-btn" data-action="dictation">
+                            <span class="btn-icon">✍️</span>
+                            听写测试
+                        </button>
+                    </div>
+                </div>
+                <div class="progress-section">
+                    <h2>学习进度</h2>
+                    <div class="progress-card">
+                        <div class="progress-header">
+                            <span>总体进度</span>
+                            <span id="progress-percent">0%</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="main-progress"></div>
+                        </div>
+                        <div class="progress-detail">
+                            <span>已掌握: <strong id="mastered-count">0</strong></span>
+                            <span>学习中: <strong id="learning-count">0</strong></span>
+                            <span>未学习: <strong id="unlearned-count">0</strong></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 学习页面 -->
+            <div class="page hidden" id="page-study">
+                <div class="page-header">
+                    <h1>学习单词</h1>
+                </div>
+                <div class="category-selector">
+                    <h3>选择词库</h3>
+                    <div class="category-list" id="category-list"></div>
+                </div>
+                <div class="study-area hidden" id="study-area">
+                    <div class="word-card">
+                        <div class="word-header">
+                            <h2 class="word-text" id="study-word"></h2>
+                            <button class="play-btn" id="study-play">
+                                <span class="play-icon">🔊</span>
+                            </button>
+                        </div>
+                        <div class="phonetic" id="study-phonetic"></div>
+                        <div class="definition" id="study-definition"></div>
+                        <div class="example" id="study-example"></div>
+                        <div class="word-actions">
+                            <button class="word-btn know" id="btn-know">认识 ✓</button>
+                            <button class="word-btn unknown" id="btn-unknown">不认识 ✗</button>
+                        </div>
+                    </div>
+                    <div class="study-progress">
+                        <span>进度: <span id="study-progress-current">0</span> / <span id="study-progress-total">0</span></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 抽查页面 -->
+            <div class="page hidden" id="page-quiz">
+                <div class="page-header">
+                    <h1>随机抽查</h1>
+                </div>
+                <div class="quiz-setup" id="quiz-setup">
+                    <div class="quiz-options">
+                        <div class="option-group">
+                            <label>抽查数量:</label>
+                            <select id="quiz-count">
+                                <option value="5">5个</option>
+                                <option value="10" selected>10个</option>
+                                <option value="20">20个</option>
+                                <option value="30">30个</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>抽查范围:</label>
+                            <select id="quiz-scope">
+                                <option value="all">全部单词</option>
+                                <option value="review" selected>需复习单词</option>
+                                <option value="new">未学习单词</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="start-btn" id="quiz-start">开始抽查</button>
+                </div>
+                <div class="quiz-area hidden" id="quiz-area">
+                    <div class="quiz-progress">
+                        <span>第 <span id="quiz-current">1</span> / <span id="quiz-total">10</span> 题</span>
+                    </div>
+                    <div class="quiz-card">
+                        <div class="quiz-word" id="quiz-word"></div>
+                        <button class="play-btn" id="quiz-play">
+                            <span class="play-icon">🔊</span>
+                        </button>
+                        <div class="quiz-meaning hidden" id="quiz-meaning">
+                            <div class="phonetic" id="quiz-phonetic"></div>
+                            <div class="definition" id="quiz-definition"></div>
+                            <div class="example" id="quiz-example"></div>
+                        </div>
+                    </div>
+                    <div class="quiz-actions">
+                        <button class="quiz-btn show-meaning" id="btn-show-meaning">显示答案</button>
+                        <div class="quiz-judge hidden" id="quiz-judge">
+                            <button class="quiz-btn wrong" id="btn-wrong">错误 ✗</button>
+                            <button class="quiz-btn correct" id="btn-correct">正确 ✓</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="quiz-result hidden" id="quiz-result">
+                    <div class="result-card">
+                        <h2>抽查完成!</h2>
+                        <div class="result-score">
+                            <span class="score-value" id="result-score">0</span>
+                            <span class="score-total">/ <span id="result-total">0</span></span>
+                        </div>
+                        <div class="result-detail">
+                            <span class="correct-count">正确: <strong id="result-correct">0</strong></span>
+                            <span class="wrong-count">错误: <strong id="result-wrong">0</strong></span>
+                        </div>
+                        <div class="result-actions">
+                            <button class="result-btn" id="btn-retry">再测一次</button>
+                            <button class="result-btn primary" id="btn-back-home">返回首页</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 听写页面 -->
+            <div class="page hidden" id="page-dictation">
+                <div class="page-header">
+                    <h1>听写测试</h1>
+                </div>
+                <div class="dictation-setup" id="dictation-setup">
+                    <div class="dictation-options">
+                        <div class="option-group">
+                            <label>听写数量:</label>
+                            <select id="dictation-count">
+                                <option value="5">5个</option>
+                                <option value="10" selected>10个</option>
+                                <option value="20">20个</option>
+                            </select>
+                        </div>
+                        <div class="option-group">
+                            <label>播放次数:</label>
+                            <select id="dictation-repeat">
+                                <option value="1">1次</option>
+                                <option value="2" selected>2次</option>
+                                <option value="3">3次</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button class="start-btn" id="dictation-start">开始听写</button>
+                </div>
+                <div class="dictation-area hidden" id="dictation-area">
+                    <div class="dictation-progress">
+                        <span>第 <span id="dictation-current">1</span> / <span id="dictation-total">10</span> 题</span>
+                    </div>
+                    <div class="dictation-card">
+                        <div class="dictation-play">
+                            <button class="big-play-btn" id="dictation-play-btn">
+                                <span class="play-icon">🔊</span>
+                            </button>
+                            <p class="play-hint">点击播放单词</p>
+                        </div>
+                        <div class="dictation-input">
+                            <input type="text" id="dictation-answer" placeholder="请输入拼写..." autocomplete="off">
+                            <button class="submit-btn" id="dictation-submit">提交</button>
+                        </div>
+                        <div class="dictation-feedback hidden" id="dictation-feedback">
+                            <div class="feedback-word" id="feedback-word"></div>
+                            <div class="feedback-status" id="feedback-status"></div>
+                        </div>
+                    </div>
+                    <div class="dictation-actions">
+                        <button class="dictation-btn skip" id="btn-skip">跳过</button>
+                        <button class="dictation-btn next hidden" id="btn-next">下一题</button>
+                    </div>
+                </div>
+                <div class="dictation-result hidden" id="dictation-result">
+                    <div class="result-card">
+                        <h2>听写完成!</h2>
+                        <div class="result-score">
+                            <span class="score-value" id="dictation-score">0</span>
+                            <span class="score-total">/ <span id="dictation-total-score">0</span></span>
+                        </div>
+                        <div class="result-detail">
+                            <span class="correct-count">正确: <strong id="dictation-correct">0</strong></span>
+                            <span class="wrong-count">错误: <strong id="dictation-wrong">0</strong></span>
+                        </div>
+                        <div class="result-actions">
+                            <button class="result-btn" id="btn-dictation-retry">再测一次</button>
+                            <button class="result-btn primary" id="btn-dictation-home">返回首页</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 复习计划页面 -->
+            <div class="page hidden" id="page-review">
+                <div class="page-header">
+                    <h1>复习计划</h1>
+                </div>
+                <div class="review-tabs">
+                    <button class="tab-btn active" data-tab="today">今日</button>
+                    <button class="tab-btn" data-tab="tomorrow">明日</button>
+                    <button class="tab-btn" data-tab="week">本周</button>
+                </div>
+                <div class="review-content">
+                    <div class="review-summary">
+                        <div class="summary-card">
+                            <span class="summary-label">今日待复习</span>
+                            <span class="summary-value" id="review-today-count">0</span>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-label">明日待复习</span>
+                            <span class="summary-value" id="review-tomorrow-count">0</span>
+                        </div>
+                        <div class="summary-card">
+                            <span class="summary-label">本周待复习</span>
+                            <span class="summary-value" id="review-week-count">0</span>
+                        </div>
+                    </div>
+                    <div class="review-list" id="review-list">
+                        <div class="review-empty" id="review-empty">
+                            <p>暂无待复习单词</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-actions">
+                    <button class="review-btn" id="btn-start-review">开始复习</button>
+                </div>
+            </div>
+
+            <!-- 学习计划页面 -->
+            <div class="page hidden" id="page-plan">
+                <div class="page-header">
+                    <h1>学习计划</h1>
+                </div>
+                <div class="plan-settings">
+                    <div class="setting-card">
+                        <h3>每日目标</h3>
+                        <div class="setting-item">
+                            <label>每日新词数量:</label>
+                            <select id="daily-new-words">
+                                <option value="5">5个</option>
+                                <option value="10" selected>10个</option>
+                                <option value="15">15个</option>
+                                <option value="20">20个</option>
+                                <option value="30">30个</option>
+                            </select>
+                        </div>
+                        <div class="setting-item">
+                            <label>每日复习次数:</label>
+                            <select id="daily-review-limit">
+                                <option value="50">50个</option>
+                                <option value="100" selected>100个</option>
+                                <option value="150">150个</option>
+                                <option value="200">200个</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="setting-card">
+                        <h3>复习设置</h3>
+                        <div class="setting-item">
+                            <label>初始复习间隔(天):</label>
+                            <input type="number" id="initial-interval" value="1" min="1" max="7">
+                        </div>
+                        <div class="setting-item">
+                            <label>最大复习间隔(天):</label>
+                            <input type="number" id="max-interval" value="30" min="7" max="90">
+                        </div>
+                    </div>
+                    <div class="setting-card">
+                        <h3>学习统计</h3>
+                        <div class="stat-row">
+                            <span>总学习天数:</span>
+                            <span id="total-study-days">0</span>
+                        </div>
+                        <div class="stat-row">
+                            <span>平均每日学习:</span>
+                            <span id="avg-daily">0</span>
+                        </div>
+                        <div class="stat-row">
+                            <span>最長连续天数:</span>
+                            <span id="max-streak">0</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="plan-actions">
+                    <button class="save-btn" id="btn-save-plan">保存设置</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
